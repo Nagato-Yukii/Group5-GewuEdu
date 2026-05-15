@@ -43,7 +43,7 @@
 ===========================================================================
 ### 时间范围
 
-截至 2026.4.10（week 5 周五）
+截至 2026.4.10（week 6 周五）
 
 ### 已完成
 
@@ -51,6 +51,21 @@
 - 添加了TinkerCoin场景,开始时有斜向上辅助拉力F，50w steps后每10wsteps降低0.2F,100w steps后无外力，耗时约为4min+4min.
 
 点击查看演示视频：[week6.mp4](../assets/ChenKaiXuan/videos/week6_0.mp4)，[training_4min_later.mp4](../assets/ChenKaiXuan/videos/week6_1.mp4)
+
+### 下一步
+
+- 美化界面
+- 建立类 Urdf Studio 场景
+===========================================================================
+### 时间范围
+
+截至 2026.5.15（week 11 周五）
+
+### 已完成
+
+- 完成ubuntu适配，共3个场景导入，允许用户在非同局域网内游玩
+
+点击查看演示视频：[week11pc.mp4](../assets/ChenKaiXuan/videos/week11pc.mp4)，[week11mobilephone.mp4](../assets/ChenKaiXuan/videos/week11mobilephone1.mp4)
 
 ### 下一步
 
